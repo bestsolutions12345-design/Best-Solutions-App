@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Same design tokens as the UI prototype and the mobile apps (packages/shared/src/theme.ts). */
+:root {
+  --bg: #f7f8fa;
+  --card: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --line: #e5e7eb;
+  --tint: #eef3fe;
+  --primary: #1a56db;
+  --primary-fill: #1a56db;
+  --sun: #ffb800;
+  --ok: #16a34a;
+  --warn: #f59e0b;
+  --err: #dc2626;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0f1d;
+    --card: #131a2e;
+    --fg: #f3f4f6;
+    --muted: #9ca3af;
+    --line: #243049;
+    --tint: #19284d;
+    --primary: #5b8cff;
+    --primary-fill: #2f5fe0;
+    --ok: #22c55e;
+    --err: #ef4444;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-tint: var(--tint);
+  --color-primary: var(--primary);
+  --color-primary-fill: var(--primary-fill);
+  --color-sun: var(--sun);
+  --color-ok: var(--ok);
+  --color-warn: var(--warn);
+  --color-err: var(--err);
+  --font-sans: var(--font-inter), "Noto Sans Gujarati", "Noto Sans Devanagari", sans-serif;
+  --font-heading: var(--font-poppins), var(--font-inter), sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+}

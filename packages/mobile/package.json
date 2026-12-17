@@ -1,0 +1,21 @@
+{
+  "name": "@best/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "@best/shared": "workspace:*"
+  },
+  "peerDependencies": {
+    "@supabase/supabase-js": "*",
+    "expo-sqlite": "*",
+    "lucide-react-native": "*",
+    "react": "*",
+    "react-native": "*",
+    "react-native-safe-area-context": "*"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}

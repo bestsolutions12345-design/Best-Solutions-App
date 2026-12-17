@@ -1,0 +1,20 @@
+{
+  "name": "best-solution",
+  "private": true,
+  "packageManager": "pnpm@12.29.0",
+  "scripts": {
+    "customer": "pnpm --filter customer start",
+    "partner": "pnpm --filter partner start",
+    "admin": "pnpm --filter admin dev",
+    "typecheck": "pnpm -r typecheck",
+    "db:push": "supabase db push",
+    "db:types": "supabase gen types typescript --linked --schema public > packages/shared/src/database.types.ts",
+    "db:test": "node scripts/db-test.mjs",
+    "db:seed": "node scripts/gen-catalog-seed.ts"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "~0.3.16",
+    "supabase": "^3.6.0"
+  },
+  "type": "module"
+}
