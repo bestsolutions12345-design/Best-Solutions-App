@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Best Solution",
-    "slug": "best-solution-customer",
+    "name": "Best Solutions",
+    "slug": "best-solutions-customer",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "bestsolution",
+    "scheme": "bestsolutions",
     "userInterfaceStyle": "automatic",
     "android": {
       "adaptiveIcon": {
@@ -15,7 +15,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.bestsolution.customer"
+      "package": "com.bestsolutions.customer"
     },
     "plugins": [
       "expo-router",

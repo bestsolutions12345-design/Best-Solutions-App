@@ -1,7 +1,7 @@
-# Best Solution: build plan (made with Claude)
+# Best Solutions: build plan (made with Claude)
 
 Apps: **Customer app** (Android), **Partner app** (Android), **Admin dashboard** (web).
-UI prototype to copy from: `C:\Users\safva\Downloads\Best Solution App UI`
+UI prototype to copy from: `C:\Users\safva\Downloads\Best Solutions App UI`
 
 ---
 
@@ -157,7 +157,7 @@ One "day" = one working session (about 4–6 hours) with Claude, including you t
 
 ### Brand
 - Logo (high quality PNG / SVG), app icon, brand colors (or keep the prototype's)
-- App names, e.g. "Best Solution" and "Best Solution Partner"
+- App names, e.g. "Best Solutions" and "Best Solutions Partner"
 - Package IDs, e.g. `com.bestsolution.customer` and `com.bestsolution.partner` (can't change after launch)
 
 ### People

@@ -14,7 +14,7 @@ export const REJECT_REASONS = [
 ] as const
 
 export const verifyMessage = ({ name, customerCode, phone, code }: VerifyInfo) =>
-  `Hi Best Solution, please verify my number.\nName: ${name}\nCustomer ID: ${customerCode}\nNumber: +91 ${phone}\nCode: ${code}`
+  `Hi Best Solutions, please verify my number.\nName: ${name}\nCustomer ID: ${customerCode}\nNumber: +91 ${phone}\nCode: ${code}`
 
 /** Opens WhatsApp with the message already typed; the customer only presses Send. */
 export const verifyLink = (info: VerifyInfo) =>

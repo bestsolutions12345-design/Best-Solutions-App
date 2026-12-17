@@ -47,7 +47,7 @@ export default function Overview() {
     <div className="space-y-6">
       <div>
         <h1 className="text-2xl font-bold">Good day, {staff.full_name.split(" ")[0] || "team"}</h1>
-        <p className="text-sm text-muted">Here&apos;s what is happening at Best Solution today.</p>
+        <p className="text-sm text-muted">Here&apos;s what is happening at Best Solutions today.</p>
       </div>
       {error && <p className="rounded-xl border border-err bg-card p-4 text-sm text-err">Couldn&apos;t load numbers: {error}</p>}
       <div className="grid grid-cols-2 gap-3 md:grid-cols-3">

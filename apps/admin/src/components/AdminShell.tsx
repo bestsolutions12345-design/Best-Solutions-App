@@ -68,7 +68,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
         >
           <div className="flex items-center justify-between px-3 py-2">
             <div>
-              <p className="font-heading text-lg font-bold text-primary">Best Solution</p>
+              <p className="font-heading text-lg font-bold text-primary">Best Solutions</p>
               <p className="text-xs text-muted">Admin · Anand</p>
             </div>
             <button className="lg:hidden p-2" onClick={() => setOpen(false)} aria-label="Close menu">
@@ -108,7 +108,7 @@ export function AdminShell({ children }: { children: ReactNode }) {
             <button onClick={() => setOpen(true)} aria-label="Open menu">
               <Menu size={22} />
             </button>
-            <p className="font-heading font-bold text-primary">Best Solution Admin</p>
+            <p className="font-heading font-bold text-primary">Best Solutions Admin</p>
           </header>
           <main className="p-4 lg:p-8 max-w-7xl">{children}</main>
         </div>

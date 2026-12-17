@@ -1,5 +1,5 @@
 -- =====================================================================
--- Best Solution: core database (day 1)
+-- Best Solutions: core database (day 1)
 -- Tables, sign-up trigger, guards and Row Level Security (RLS).
 -- Booking actions (create / accept / OTP start + finish) are added on day 2
 -- as server functions, so apps can never change a booking directly.

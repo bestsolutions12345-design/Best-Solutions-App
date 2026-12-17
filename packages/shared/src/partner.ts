@@ -36,5 +36,5 @@ export const TRAINING: { id: string; title: string; minutes: number; points: str
   { id: "otp", title: "OTP: start & finish safely", minutes: 2, points: ["Start only with the customer's start OTP", "Finish only with the completion OTP, after the work is done", "Never ask for an OTP on a phone call"] },
   { id: "manners", title: "Customer manners", minutes: 3, points: ["Wear your ID card and greet the customer", "Explain the work and price before you start", "Clean up the work area before leaving"] },
   { id: "safety", title: "Electrical safety", minutes: 4, points: ["Switch off the main before any wiring work", "Use insulated tools and footwear", "Unsafe situation? Stop and call support or 112"] },
-  { id: "money", title: "Payment & app fee", minutes: 2, points: ["Collect the exact amount shown, by cash or UPI", "Agree your service charge with the customer and collect it directly: it's all yours", "Pay ₹50 per job to Best Solution as a monthly bill"] },
+  { id: "money", title: "Payment & app fee", minutes: 2, points: ["Collect the exact amount shown, by cash or UPI", "Agree your service charge with the customer and collect it directly: it's all yours", "Pay ₹50 per job to Best Solutions as a monthly bill"] },
 ]

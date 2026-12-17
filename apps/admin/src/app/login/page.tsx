@@ -26,7 +26,7 @@ export default function LoginPage() {
     <main className="min-h-screen grid place-items-center p-4">
       <form onSubmit={submit} className="w-full max-w-sm rounded-2xl border border-line bg-card p-6 space-y-4 shadow-sm">
         <div>
-          <h1 className="text-2xl font-bold">Best Solution</h1>
+          <h1 className="text-2xl font-bold">Best Solutions</h1>
           <p className="text-sm text-muted">Admin dashboard · staff sign in</p>
         </div>
         <label className="block space-y-1">

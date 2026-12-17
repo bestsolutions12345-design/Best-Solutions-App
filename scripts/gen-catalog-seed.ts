@@ -29,7 +29,7 @@ const settings: Record<string, unknown> = {
   accept_minutes: 5,
   working_hours: { firstSlot: 8, lastSlot: 21 },
   // PLACEHOLDERS: the owner sets the real values in the admin Settings page.
-  business: { name: "Best Solution", city: "Anand", phone: "", whatsapp: "", upiId: "", email: "" },
+  business: { name: "Best Solutions", city: "Anand", phone: "", whatsapp: "", upiId: "", email: "" },
 }
 lines.push("insert into public.app_settings (key, value) values")
 lines.push(Object.entries(settings).map(([k, v]) => `  (${q(k)}, ${q(JSON.stringify(v))}::jsonb)`).join(",\n"))

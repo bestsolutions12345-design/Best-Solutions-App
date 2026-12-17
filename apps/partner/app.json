@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "Best Solution Partner",
-    "slug": "best-solution-partner",
+    "name": "Best Solutions Partner",
+    "slug": "best-solutions-partner",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "bestsolutionpartner",
+    "scheme": "bestsolutionspartner",
     "userInterfaceStyle": "automatic",
     "android": {
       "adaptiveIcon": {
@@ -15,7 +15,7 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "com.bestsolution.partner"
+      "package": "com.bestsolutions.partner"
     },
     "plugins": [
       "expo-router",

@@ -50,5 +50,5 @@ insert into public.app_settings (key, value) values
   ('pricing', '{"visitCharge":100,"farVisitCharge":150,"instantFee":20,"ownerFee":50,"farAreas":["Karamsad","Mogri","Lambhvel","Jitodia","Bakrol","Gamdi","Boriavi","Vasad"]}'::jsonb),
   ('accept_minutes', '5'::jsonb),
   ('working_hours', '{"firstSlot":8,"lastSlot":21}'::jsonb),
-  ('business', '{"name":"Best Solution","city":"Anand","phone":"","whatsapp":"","upiId":"","email":""}'::jsonb)
+  ('business', '{"name":"Best Solutions","city":"Anand","phone":"","whatsapp":"","upiId":"","email":""}'::jsonb)
 on conflict (key) do nothing;

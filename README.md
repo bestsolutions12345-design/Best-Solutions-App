@@ -1,11 +1,11 @@
-# Best Solution
+# Best Solutions
 
 Home services for Anand: a **customer app** and a **partner app** (Android, Expo / React Native) and an
 **admin dashboard** (Next.js), all on **Supabase**.
 
 ```
-apps/customer     Expo app: book services            (package com.bestsolution.customer)
-apps/partner      Expo app: service partners          (package com.bestsolution.partner)
+apps/customer     Expo app: book services            (package com.bestsolutions.customer)
+apps/partner      Expo app: service partners          (package com.bestsolutions.partner)
 apps/admin        Next.js admin dashboard             (deploy on Vercel, root folder apps/admin)
 packages/shared   Types, booking rules, prices, catalogue, theme (used by all three)
 packages/mobile   Supabase client, sign-in, UI pieces shared by the two Expo apps

@@ -11,7 +11,7 @@ export default function TabsLayout() {
     return (
       <Center>
         <Title>Partner account</Title>
-        <Body style={{ textAlign: "center" }}>This email is registered as a service partner. Use the Best Solution Partner app, or sign in with a customer account.</Body>
+        <Body style={{ textAlign: "center" }}>This email is registered as a service partner. Use the Best Solutions Partner app, or sign in with a customer account.</Body>
         <Button label="Sign out" variant="outline" onPress={signOut} />
       </Center>
     )

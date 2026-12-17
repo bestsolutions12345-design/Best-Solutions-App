@@ -6,8 +6,8 @@ const inter = Inter({ variable: "--font-inter", subsets: ["latin"] })
 const poppins = Poppins({ variable: "--font-poppins", subsets: ["latin"], weight: ["500", "600", "700"] })
 
 export const metadata: Metadata = {
-  title: { default: "Best Solution Admin", template: "%s · Best Solution Admin" },
-  description: "Admin dashboard for Best Solution home services, Anand",
+  title: { default: "Best Solutions Admin", template: "%s · Best Solutions Admin" },
+  description: "Admin dashboard for Best Solutions home services, Anand",
   robots: { index: false, follow: false },
 }
 

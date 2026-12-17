@@ -1,11 +1,11 @@
-# Best Solution: 10-day fast-track plan (with Claude)
+# Best Solutions: 10-day fast-track plan (with Claude)
 
 Goal in 10 days: a **working first version (MVP)** of the
 **Customer app** (Android) + **Partner app** (Android) + **Admin dashboard** (web),
 uploaded to Google Play **closed testing**.
 
 Each day is a full working day (8–10 hours) with Claude: Claude builds, you test on your phone the same day.
-UI to copy from: `C:\Users\safva\Downloads\Best Solution App UI`
+UI to copy from: `C:\Users\safva\Downloads\Best Solutions App UI`
 Full feature plan (for after day 10): `BUILD-PLAN.md`
 
 ---
